@@ -203,8 +203,7 @@
             <p>SWEET est le simulateur du Cerema dédié à la simulation des capteurs perceptifs en conditions météorologiques perturbées. Le projet prévoit d’y développer et d’y évaluer de nouvelles méthodes de simulation adaptées aux milieux diffusants denses, ainsi que des accélérateurs guidés par la physique.</p>
             <a class="resource-link" href="https://cv.hal.science/researchercerema" target="_blank" rel="noreferrer">Publications liées à SWEET sur HAL <span aria-hidden="true">↗</span></a>
             <div class="sweet-actions">
-              <button class="button button-primary" type="button" data-coming-soon aria-controls="sweet-coming-soon" aria-expanded="false">Simuler avec SWEET <span aria-hidden="true">→</span></button>
-              <span class="coming-soon-message" id="sweet-coming-soon" role="status" aria-live="polite" hidden>Coming soon</span>
+              <a class="button button-primary" href="https://abd8989.github.io/offre-service-numerique/sweet.html">Découvrir SWEET <span aria-hidden="true">→</span></a>
             </div>
           </div>
           <div class="platform-note">
@@ -300,15 +299,6 @@
     </footer>
     <script data-goatcounter="https://rte-dense-cerema.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
     <script>
-      document.querySelectorAll("[data-coming-soon]").forEach((button) => {
-        button.addEventListener("click", () => {
-          const notice = document.getElementById(button.getAttribute("aria-controls"));
-          if (notice) {
-            notice.hidden = false;
-            button.setAttribute("aria-expanded", "true");
-          }
-        });
-      });
       const visitorCount = document.getElementById("visitor-count");
       const trackingScript = document.querySelector("script[data-goatcounter]");
       if (visitorCount && trackingScript) {
